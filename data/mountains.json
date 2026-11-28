@@ -1,0 +1,3142 @@
+{
+ "meta": {
+  "title": "山海经山川序列",
+  "group_count": 16,
+  "mountain_count": 241,
+  "note": "南山经、西山经为完整序列；北山经、东山经、中山经节取有异兽之山；四海异览辑海经奇观",
+  "updated": "2026-11-28"
+ },
+ "groups": [
+  {
+   "id": "ns1",
+   "name": "南山经·鹊山之首",
+   "jing": "南山经",
+   "full": true,
+   "god": "其神状皆鸟身而龙首",
+   "sum": "凡十山，二千九百五十里",
+   "mounts": [
+    {
+     "id": "zhaoyao",
+     "name": "招摇之山",
+     "step": "南山经之首曰鹊山，其首曰招摇之山",
+     "text": "南山经之首曰鹊山。其首曰招摇之山，临于西海之上，多桂，多金玉。",
+     "beasts": [
+      "shengsheng"
+     ],
+     "plants": [
+      "zhuyu",
+      "migu"
+     ],
+     "minerals": [
+      "yupei"
+     ],
+     "raw": []
+    },
+    {
+     "id": "tangting",
+     "name": "堂庭之山",
+     "step": "又东三百里",
+     "text": "又东三百里，曰堂庭之山，多棪木，多白猿，多水玉，多黄金。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "水玉"
+     ]
+    },
+    {
+     "id": "yuanyi",
+     "name": "猨翼之山",
+     "step": "又东三百八十里",
+     "text": "又东三百八十里，曰猨翼之山，其中多怪兽，水多怪鱼，多白玉，多蝮虫，多怪蛇，多怪木，不可以上。",
+     "beasts": [],
+     "minerals": [],
+     "note": "怪兽怪鱼不知其名，不可以上",
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "niumyang",
+     "name": "杻阳之山",
+     "step": "又东三百七十里",
+     "text": "又东三百七十里，曰杻阳之山，其阳多赤金，其阴多白金。",
+     "beasts": [
+      "lushu",
+      "xuangui"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dishan",
+     "name": "柢山",
+     "step": "又东三百里",
+     "text": "又东三百里曰柢山，多水，无草木。",
+     "beasts": [
+      "lu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "danyuan",
+     "name": "亶爰之山",
+     "step": "又东四百里",
+     "text": "又东四百里，曰亶爰之山，多水，无草木，不可以上。",
+     "beasts": [
+      "lei"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jishan",
+     "name": "基山",
+     "step": "又东三百里",
+     "text": "又东三百里，曰基山，其阳多玉，其阴多怪木。",
+     "beasts": [
+      "boyi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qingqiu",
+     "name": "青丘之山",
+     "step": "又东三百里",
+     "text": "又东三百里，曰青丘之山，其阳多玉，其阴多青雘。",
+     "beasts": [
+      "jiuweihu",
+      "guanguan",
+      "chiru"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jiwei",
+     "name": "箕尾之山",
+     "step": "又东三百五十里",
+     "text": "又东三百五十里，曰箕尾之山，其尾踆于东海，多沙石。汸水出焉，而南流注于淯，其中多白玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ns2",
+   "name": "南次二经",
+   "jing": "南山经",
+   "full": true,
+   "god": "其神状皆龙身而鸟首",
+   "sum": "自柜山至于漆吴之山，凡十七山，七千二百里",
+   "mounts": [
+    {
+     "id": "guishan",
+     "name": "柜山",
+     "step": "南次二经之首",
+     "text": "南次二经之首，曰柜山，西临流黄，北望诸毗，东望长右。英水出焉，西南流注于赤水，其中多白玉，多丹粟。",
+     "beasts": [
+      "lili",
+      "zhu"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉",
+      "丹粟"
+     ]
+    },
+    {
+     "id": "changyou",
+     "name": "长右之山",
+     "step": "东南四百五十里",
+     "text": "东南四百五十里，曰长右之山，无草木，多水。",
+     "beasts": [
+      "changyou"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yaoguang",
+     "name": "尧光之山",
+     "step": "又东三百四十里",
+     "text": "又东三百四十里，曰尧光之山，其阳多玉，其阴多金。",
+     "beasts": [
+      "huaihuai"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yushan_ns",
+     "name": "羽山",
+     "step": "又东三百五十里",
+     "text": "又东三百五十里，曰羽山，其下多水，其上多雨，无草木，多蝮虫。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qufu",
+     "name": "瞿父之山",
+     "step": "又东三百七十里",
+     "text": "又东三百七十里，曰瞿父之山，无草木，多金玉。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "juyu",
+     "name": "句余之山",
+     "step": "又东四百里",
+     "text": "又东四百里，曰句余之山，无草木，多金玉。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fuyu",
+     "name": "浮玉之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰浮玉之山，北望具区，东望诸毗。苕水出于其阴，北流注于具区。",
+     "beasts": [
+      "zhi2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "chengshan_ns",
+     "name": "成山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰成山，四方而三坛，其上多金玉，其下多青雘。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "huiji",
+     "name": "会稽之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰会稽之山，四方，其上多金玉，其下多砆石。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yishan",
+     "name": "夷山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰夷山，无草木，多沙石。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "pugou",
+     "name": "仆勾之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰仆勾之山，其上多金玉，其下多草木，无鸟兽，无水。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xianyin",
+     "name": "咸阴之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰咸阴之山，无草木，无水。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xunshan",
+     "name": "洵山",
+     "step": "又东四百里",
+     "text": "又东四百里，曰洵山，其阳多金，其阴多玉。洵水出焉，而南流注于阏之泽，其中多芘蠃。",
+     "beasts": [
+      "huan"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "huosha",
+     "name": "虖勺之山",
+     "step": "又东四百里",
+     "text": "又东四百里，曰虖勺之山，其上多梓楠，其下多荆杞。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "quwu",
+     "name": "区吴之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰区吴之山，无草木，多沙石。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "luwu2",
+     "name": "鹿吴之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰鹿吴之山，上无草木，多金石。泽更之水出焉，而南流注于滂水。",
+     "beasts": [
+      "gudiao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qiwu",
+     "name": "漆吴之山",
+     "step": "东五百里",
+     "text": "东五百里，曰漆吴之山，无草木，多博石，无玉。处于东海，望丘山，其光载出载入，是惟日次。",
+     "beasts": [],
+     "note": "太阳在此起落",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "ns3",
+   "name": "南次三经",
+   "jing": "南山经",
+   "full": true,
+   "god": "其神皆龙身而人面",
+   "sum": "自天虞之山以至南禺之山，凡一十四山，六千五百三十里",
+   "mounts": [
+    {
+     "id": "tianyu",
+     "name": "天虞之山",
+     "step": "南次三经之首",
+     "text": "南次三经之首，曰天虞之山，其下多水，不可以上。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "daoguo",
+     "name": "祷过之山",
+     "step": "东五百里",
+     "text": "东五百里，曰祷过之山，其上多金玉，其下多犀兕，多象。泿水出焉，而南流注于海。",
+     "beasts": [
+      "juru",
+      "hujiao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "danxue",
+     "name": "丹穴之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰丹穴之山，其上多金玉。丹水出焉，而南流注于渤海。",
+     "beasts": [
+      "fenghuang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fashuang",
+     "name": "发爽之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰发爽之山，无草木，多水，多白猿。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "maoshan",
+     "name": "旄山之尾",
+     "step": "又东四百里",
+     "text": "又东四百里，至于旄山之尾。其南有谷，曰育遗，多怪鸟，凯风自是出。",
+     "beasts": [],
+     "note": "育遗之谷，多怪鸟，凯风自此出",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "feishan",
+     "name": "非山之首",
+     "step": "又东四百里",
+     "text": "又东四百里，至于非山之首，其上多金玉，无水，其下多蝮虫。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yangjia",
+     "name": "阳夹之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰阳夹之山，无草木，多水。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guanxiang",
+     "name": "灌湘之山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰灌湘之山，上多木，无草，多怪鸟，无兽。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jishan_ns",
+     "name": "鸡山",
+     "step": "又东五百里",
+     "text": "又东五百里，曰鸡山，其上多金，其下多丹雘。黑水出焉，而南流注于海。",
+     "beasts": [
+      "zhanyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "lingqiu",
+     "name": "令丘之山",
+     "step": "又东四百里",
+     "text": "又东四百里，曰令丘之山，无草木，多火。其南有谷焉，曰中谷，条风自是出。",
+     "beasts": [
+      "yong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "lunzhe",
+     "name": "仑者之山",
+     "step": "又东三百七十里",
+     "text": "又东三百七十里，曰仑者之山，其上多金玉，其下多青雘。",
+     "beasts": [
+      "baigao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yugao",
+     "name": "禺稿之山",
+     "step": "又东五百八十里",
+     "text": "又东五百八十里，曰禺稿之山，多怪兽，多大蛇。",
+     "beasts": [],
+     "note": "怪兽大蛇不知其名",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "nanyu",
+     "name": "南禺之山",
+     "step": "又东五百八十里",
+     "text": "又东五百八十里，曰南禺之山，其上多金玉，其下多水。有穴焉，水出辄入，夏乃出，冬则闭。佐水出焉，而东南流注于海。",
+     "beasts": [
+      "yuanchu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "xs1",
+   "name": "西山经·华山之首",
+   "jing": "西山经",
+   "full": true,
+   "god": "华山冢也，祠之用太牢",
+   "sum": "自钱来之山至于騩山，凡十九山，二千九百五十七里",
+   "mounts": [
+    {
+     "id": "qianlai",
+     "name": "钱来之山",
+     "step": "西山经华山之首",
+     "text": "西山经华山之首，曰钱来之山，其上多松，其下多洗石。",
+     "beasts": [
+      "qianyang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "songguo",
+     "name": "松果之山",
+     "step": "西四十五里",
+     "text": "西四十五里，曰松果之山。濩水出焉，北流注于渭，其中多铜。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "铜"
+     ]
+    },
+    {
+     "id": "taihua",
+     "name": "太华之山",
+     "step": "又西六十里",
+     "text": "又西六十里，曰太华之山，削成而四方，其高五千仞，其广十里，鸟兽莫居。",
+     "beasts": [
+      "feiyi_taihua"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xiaohua",
+     "name": "小华之山",
+     "step": "又西八十里",
+     "text": "又西八十里，曰小华之山，其木多荆杞，其阴多磬石，其阳多㻬琈之玉。",
+     "beasts": [
+      "chibi"
+     ],
+     "plants": [
+      "bili"
+     ],
+     "minerals": [],
+     "raw": [
+      "磬石",
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "fuyu_xs",
+     "name": "符禺之山",
+     "step": "又西八十里",
+     "text": "又西八十里，曰符禺之山，其阳多铜，其阴多铁。符禺之水出焉，而北流注于渭。",
+     "beasts": [
+      "conglong",
+      "min"
+     ],
+     "plants": [
+      "wenjing",
+      "tiaocao"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "shicui",
+     "name": "石脆之山",
+     "step": "又西六十里",
+     "text": "又西六十里，曰石脆之山，其阳多㻬琈之玉，其阴多铜。灌水出焉，而北流注于禺水，其中有流赭，以涂牛马无病。",
+     "beasts": [],
+     "minerals": [],
+     "note": "流赭涂牛马无病",
+     "plants": [],
+     "raw": [
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "yingshan",
+     "name": "英山",
+     "step": "又西七十里",
+     "text": "又西七十里，曰英山，其阴多铁，其阳多赤金。禺水出焉，北流注于招水。",
+     "beasts": [
+      "feiyi_ying"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zhushan",
+     "name": "竹山",
+     "step": "又西五十二里",
+     "text": "又西五十二里，曰竹山，其阳多竹箭，多苍玉。丹水出焉，东南流注于洛水，其中多水玉，多人鱼。",
+     "beasts": [
+      "haoyi"
+     ],
+     "plants": [
+      "huangguan"
+     ],
+     "minerals": [],
+     "raw": [
+      "水玉"
+     ]
+    },
+    {
+     "id": "fushan_xs",
+     "name": "浮山",
+     "step": "又西百二十里",
+     "text": "又西百二十里，曰浮山，多盼木，枳叶而无伤，木虫居之。",
+     "beasts": [],
+     "plants": [
+      "xuncao"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yuci",
+     "name": "羭次之山",
+     "step": "又西七十里",
+     "text": "又西七十里，曰羭次之山，漆水出焉，北流注于渭。其阴多赤铜，其阳多婴垣之玉。",
+     "beasts": [
+      "xiao",
+      "tuofei"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "婴垣之玉"
+     ]
+    },
+    {
+     "id": "shishan",
+     "name": "时山",
+     "step": "又西百五十里",
+     "text": "又西百五十里，曰时山，无草木。逐水出焉，北流注于渭，其中多水玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "水玉"
+     ]
+    },
+    {
+     "id": "nanshan_xs",
+     "name": "南山",
+     "step": "又西百七十里",
+     "text": "又西百七十里，曰南山，上多丹粟。丹水出焉，北流注于渭。兽多猛豹，鸟多尸鸠。",
+     "beasts": [],
+     "minerals": [],
+     "note": "兽多猛豹，鸟多尸鸠",
+     "plants": [],
+     "raw": [
+      "丹粟"
+     ]
+    },
+    {
+     "id": "dashii",
+     "name": "大时之山",
+     "step": "又西百八十里",
+     "text": "又西百八十里，曰大时之山，上多榖柞，下多杻橿，阴多银，阳多白玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "bozhong",
+     "name": "嶓冢之山",
+     "step": "又西三百二十里",
+     "text": "又西三百二十里，曰嶓冢之山，汉水出焉，而东南流注于沔。兽多犀兕熊罴，鸟多白翰赤鷩。",
+     "beasts": [],
+     "plants": [
+      "girong"
+     ],
+     "note": "汉水所出",
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "tiandi",
+     "name": "天帝之山",
+     "step": "又西三百五十里",
+     "text": "又西三百五十里，曰天帝之山，上多棕楠，下多菅蕙。",
+     "beasts": [
+      "xibian",
+      "li4"
+     ],
+     "plants": [
+      "duheng"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "gaotu",
+     "name": "皋涂之山",
+     "step": "西南三百八十里",
+     "text": "西南三百八十里，曰皋涂之山，其阳多丹粟，其阴多银、黄金，其上多桂木。",
+     "beasts": [
+      "ruanyu",
+      "shusi"
+     ],
+     "minerals": [
+      "yushi"
+     ],
+     "plants": [],
+     "raw": []
+    },
+    {
+     "id": "huangshan",
+     "name": "黄山",
+     "step": "又西百八十里",
+     "text": "又西百八十里，曰黄山，无草木，多竹箭。盼水出焉，西流注于赤水，其中多玉。",
+     "beasts": [
+      "min2",
+      "yingwu"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "玉"
+     ]
+    },
+    {
+     "id": "cuishan",
+     "name": "翠山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰翠山，其阳多黄金、玉，其阴多旄牛、羚麝。",
+     "beasts": [
+      "lei3"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guishan_xs",
+     "name": "騩山",
+     "step": "又西二百五十里",
+     "text": "又西二百五十里，曰騩山，是錞于西海，无草木，多玉。凄水出焉，西流注于海，其中多采石、黄金，多丹粟。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "采石"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xs2",
+   "name": "西次二经",
+   "jing": "西山经",
+   "full": true,
+   "god": "十神人面马身，七神人面牛身，是为飞兽之神",
+   "sum": "自钤山至于莱山，凡十七山，四千一百四十里",
+   "mounts": [
+    {
+     "id": "qianshan",
+     "name": "钤山",
+     "step": "西次二经之首",
+     "text": "西次二经之首，曰钤山，其上多铜，其下多玉，其木多杻橿。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "taimao",
+     "name": "泰冒之山",
+     "step": "西二百里",
+     "text": "西二百里，曰泰冒之山，其阳多金，其阴多铁。浴水出焉，东流注于河，其中多藻玉，多白蛇。",
+     "beasts": [],
+     "minerals": [],
+     "note": "多白蛇",
+     "plants": [],
+     "raw": [
+      "白蛇",
+      "藻玉"
+     ]
+    },
+    {
+     "id": "shuli",
+     "name": "数历之山",
+     "step": "又西一百七十里",
+     "text": "又西一百七十里，曰数历之山，其上多黄金，其下多银。楚水出焉，而南流注于渭，其中多白珠。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白珠"
+     ]
+    },
+    {
+     "id": "gaoshan",
+     "name": "高山",
+     "step": "又西百五十里",
+     "text": "又西百五十里，曰高山，其上多银，其下多青碧、雄黄。泾水出焉，而东流注于渭，其中多磬石、青碧。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "磬石",
+      "青雄黄"
+     ]
+    },
+    {
+     "id": "nuchuang",
+     "name": "女床之山",
+     "step": "西南三百里",
+     "text": "西南三百里，曰女床之山，其阳多赤铜，其阴多石涅。",
+     "beasts": [
+      "luanniao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "longshou",
+     "name": "龙首之山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰龙首之山，其阳多黄金，其阴多铁。苕水出焉，东南流注于泾水，其中多美玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "美玉"
+     ]
+    },
+    {
+     "id": "lutai",
+     "name": "鹿台之山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰鹿台之山，其上多白玉，其下多银，其兽多㸲牛、羬羊、白豪。",
+     "beasts": [
+      "fuxi"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "niaowei",
+     "name": "鸟危之山",
+     "step": "西南二百里",
+     "text": "西南二百里，曰鸟危之山，其阳多磬石，其阴多檀楮。鸟危之水出焉，西流注于赤水，其中多丹粟。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "磬石",
+      "丹粟"
+     ]
+    },
+    {
+     "id": "xiaoci",
+     "name": "小次之山",
+     "step": "又西四百里",
+     "text": "又西四百里，曰小次之山，其上多白玉，其下多赤铜。",
+     "beasts": [
+      "zhuyan"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "daci",
+     "name": "大次之山",
+     "step": "又西三百里",
+     "text": "又西三百里，曰大次之山，其阳多垩，其阴多碧，其兽多㸲牛、麢羊。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xunwu",
+     "name": "薰吴之山",
+     "step": "又西四百里",
+     "text": "又西四百里，曰薰吴之山，无草木，多金玉。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "diyang",
+     "name": "厎阳之山",
+     "step": "又西四百里",
+     "text": "又西四百里，曰厎阳之山，其木多稷楠、豫章，其兽多犀兕、虎豹、㸲牛。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zhongshou",
+     "name": "众兽之山",
+     "step": "又西二百五十里",
+     "text": "又西二百五十里，曰众兽之山，其上多㻬琈之玉，其下多檀楮，多黄金，其兽多犀兕。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "huangren",
+     "name": "皇人之山",
+     "step": "又西五百里",
+     "text": "又西五百里，曰皇人之山，其上多金玉，其下多青雄黄。皇水出焉，西流注于赤水，其中多丹粟。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "青雄黄"
+     ]
+    },
+    {
+     "id": "zhonghuang",
+     "name": "中皇之山",
+     "step": "又西三百里",
+     "text": "又西三百里，曰中皇之山，其上多黄金，其下多蕙、棠。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": [
+      "蕙、棠"
+     ]
+    },
+    {
+     "id": "xihuang",
+     "name": "西皇之山",
+     "step": "又西三百五十里",
+     "text": "又西三百五十里，曰西皇之山，其阳多金，其阴多铁，其兽多麋鹿、㸲牛。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "laishan",
+     "name": "莱山",
+     "step": "又西三百五十里",
+     "text": "又西三百五十里，曰莱山，其木多檀楮，其鸟多罗罗，是食人。",
+     "beasts": [
+      "luoluo"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "xs3",
+   "name": "西次三经",
+   "jing": "西山经",
+   "full": true,
+   "god": "其神状皆羊身人面",
+   "sum": "崇吾之山至于翼望之山，凡二十三山，六千七百四十四里",
+   "mounts": [
+    {
+     "id": "chongwu",
+     "name": "崇吾之山",
+     "step": "西次三经之首",
+     "text": "西次三经之首，曰崇吾之山，在河之南，北望冢遂，南望䍃之泽，西望帝之搏兽之丘，东望䗡渊。",
+     "beasts": [
+      "jufu",
+      "manman_bird"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "changsha",
+     "name": "长沙之山",
+     "step": "西北三百里",
+     "text": "西北三百里，曰长沙之山。泚水出焉，北流注于泑水，无草木，多青雄黄。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "青雄黄"
+     ]
+    },
+    {
+     "id": "buzhou",
+     "name": "不周之山",
+     "step": "又西北三百七十里",
+     "text": "又西北三百七十里，曰不周之山。北望诸毗之山，临彼岳崇之山，东望泑泽，河水所潜也，其原浑浑泡泡。",
+     "beasts": [
+      "jiaguo"
+     ],
+     "note": "河水所潜，其原浑浑泡泡",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "mishan",
+     "name": "峚山",
+     "step": "又西北四百二十里",
+     "text": "又西北四百二十里，曰峚山，其上多丹木，丹水出焉，西流注于稷泽，其中多白玉。",
+     "beasts": [
+      "danmu",
+      "yugao"
+     ],
+     "note": "黄帝取玉荣投之钟山之阳",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zhongshan",
+     "name": "钟山",
+     "step": "又西北四百二十里",
+     "text": "又西北四百二十里，曰钟山。",
+     "beasts": [
+      "gu",
+      "qinpai"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "taiqi",
+     "name": "泰器之山",
+     "step": "又西百八十里",
+     "text": "又西百八十里，曰泰器之山。观水出焉，西流注于流沙。",
+     "beasts": [
+      "wenyao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "huaijiang",
+     "name": "槐江之山",
+     "step": "又西三百二十里",
+     "text": "又西三百二十里，曰槐江之山，实惟帝之平圃。南望昆仑，其光熊熊，其气魂魂。西望大泽，后稷所潜也。东望恒山四成，有穷鬼居之。",
+     "beasts": [
+      "yingzhao"
+     ],
+     "note": "另有天神，状如牛八足二首马尾，见则其邑有兵",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "kunlun",
+     "name": "昆仑之丘",
+     "step": "西南四百里",
+     "text": "西南四百里，曰昆仑之丘，是实惟帝之下都。河水出焉，而南流注于无达。",
+     "beasts": [
+      "luwu",
+      "tulou",
+      "qinyuan",
+      "chunniao"
+     ],
+     "plants": [
+      "shatang",
+      "pincao"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "leyou",
+     "name": "乐游之山",
+     "step": "又西三百七十里",
+     "text": "又西三百七十里，曰乐游之山。桃水出焉，西流注于稷泽，是多白玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "luomu",
+     "name": "蠃母之山",
+     "step": "西水行四百里，曰流沙，二百里至于",
+     "text": "西水行四百里，曰流沙，二百里至于蠃母之山，其上多玉，其下多青石而无水。",
+     "beasts": [
+      "changcheng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yushan_xs",
+     "name": "玉山",
+     "step": "又西北三百五十里",
+     "text": "又西北三百五十里，曰玉山，是西王母所居也。",
+     "beasts": [
+      "xiwangmu",
+      "jiao3",
+      "shengyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xuanyuanqiu",
+     "name": "轩辕之丘",
+     "step": "又西四百八十里",
+     "text": "又西四百八十里，曰轩辕之丘，无草木。洵水出焉，南流注于黑水，其中多丹粟，多青雄黄。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "丹粟"
+     ]
+    },
+    {
+     "id": "jishi",
+     "name": "积石之山",
+     "step": "又西三百里",
+     "text": "又西三百里，曰积石之山，其下有石门，河水冒以西流。是山也，万物无不有焉。",
+     "beasts": [],
+     "note": "万物无不有",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "changliu",
+     "name": "长留之山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰长留之山，是多文玉石。实惟员神磈氏之宫。",
+     "beasts": [
+      "shaohao"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "文玉石"
+     ]
+    },
+    {
+     "id": "zhangzuo",
+     "name": "章莪之山",
+     "step": "又西二百八十里",
+     "text": "又西二百八十里，曰章莪之山，无草木，多瑶碧。所为甚怪。",
+     "beasts": [
+      "zheng",
+      "bifang"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "瑶碧"
+     ]
+    },
+    {
+     "id": "yinshan_xs3",
+     "name": "阴山（西次三经）",
+     "step": "又西三百里",
+     "text": "又西三百里，曰阴山。浊浴之水出焉，而南流注于蕃泽，其中多文贝。",
+     "beasts": [
+      "tiangou"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "futi",
+     "name": "符惕之山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰符惕之山，其上多棕楠，下多金玉。是山也，多怪雨，风云之所出也。",
+     "beasts": [
+      "jiangyi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sanwei",
+     "name": "三危之山",
+     "step": "又西二百二十里",
+     "text": "又西二百二十里，曰三危之山，三青鸟居之。是山也，广员百里。",
+     "beasts": [
+      "sanqingniao",
+      "aoyin",
+      "chi3"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guishan_xs3",
+     "name": "騩山（西次三经）",
+     "step": "又西一百九十里",
+     "text": "又西一百九十里，曰騩山，其上多玉而无石。其音常如钟磬。其下多积蛇。",
+     "beasts": [
+      "qitong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "tianshan",
+     "name": "天山",
+     "step": "又西三百五十里",
+     "text": "又西三百五十里，曰天山，多金玉，有青雄黄。英水出焉，而西南流注于汤谷。",
+     "beasts": [
+      "dijiang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "youshan",
+     "name": "泑山",
+     "step": "又西二百九十里",
+     "text": "又西二百九十里，曰泑山，其上多婴短之玉，其阳多瑾瑜之玉。是山也，西望日之所入。",
+     "beasts": [
+      "ruchun"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "瑾瑜之玉"
+     ]
+    },
+    {
+     "id": "yiwang",
+     "name": "翼望之山",
+     "step": "西水行百里，至于",
+     "text": "西水行百里，至于翼望之山，无草木，多金玉。",
+     "beasts": [
+      "huan2",
+      "qiyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "xs4",
+   "name": "西次四经",
+   "jing": "西山经",
+   "full": true,
+   "god": "其祠之礼皆用一白鸡祈",
+   "sum": "自阴山以下至于崦嵫之山，凡十九山，三千六百八十里",
+   "mounts": [
+    {
+     "id": "yinshan_xs4",
+     "name": "阴山（西次四经）",
+     "step": "西次四经之首",
+     "text": "西次四经之首，曰阴山，上多榖，无石，其草多茆、蕃。阴水出焉，西流注于洛。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": [
+      "茆、蕃"
+     ]
+    },
+    {
+     "id": "laoshan_xs",
+     "name": "劳山",
+     "step": "北五十里",
+     "text": "北五十里，曰劳山，多茈草。弱水出焉，而西流注于洛。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": [
+      "茈草"
+     ]
+    },
+    {
+     "id": "bafu",
+     "name": "罢父之山",
+     "step": "西五十里",
+     "text": "西五十里，曰罢父之山，洱水出焉，而西流注于洛，其中多茈、碧。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "茈、碧"
+     ]
+    },
+    {
+     "id": "shenshan",
+     "name": "申山",
+     "step": "北七十里",
+     "text": "北七十里，曰申山，其阳多金玉。区水出焉，而东流注于河。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "niaoshan",
+     "name": "鸟山",
+     "step": "北二百里",
+     "text": "北二百里，曰鸟山，其上多桑，其下多楮，其阴多铁，其阳多玉。辱水出焉，而东流注于河。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "shangshen",
+     "name": "上申之山",
+     "step": "又北百二十里",
+     "text": "又北百二十里，曰上申之山，上无草木，而多硌石，下多榛楛，兽多白鹿。",
+     "beasts": [
+      "danghu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zhuci",
+     "name": "诸次之山",
+     "step": "又北百八十里",
+     "text": "又北百八十里，曰诸次之山，诸次之水出焉，而东流注于河。是山也，多木无草，鸟兽莫居，是多众蛇。",
+     "beasts": [],
+     "note": "多众蛇",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "haoshan",
+     "name": "号山",
+     "step": "又北百八十里",
+     "text": "又北百八十里，曰号山，其木多漆、棕，其草多药、芎䓖，多泠石。端水出焉，而东流注于河。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "泠石"
+     ]
+    },
+    {
+     "id": "yushan_xs4",
+     "name": "盂山",
+     "step": "又北二百二十里",
+     "text": "又北二百二十里，曰盂山，其阴多铁，其阳多铜，其兽多白狼白虎，其鸟多白雉白翟。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "baiyu_shan",
+     "name": "白於之山",
+     "step": "西二百五十里",
+     "text": "西二百五十里，曰白於之山，上多松柏，下多栎檀。洛水出于其阳，而东流注于渭。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "shenshou",
+     "name": "申首之山",
+     "step": "西北三百里",
+     "text": "西北三百里，曰申首之山，无草木，冬夏有雪。申水出于其上，潜于其下，是多白玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "jinggu",
+     "name": "泾谷之山",
+     "step": "又西五十五里",
+     "text": "又西五十五里，曰泾谷之山。泾水出焉，东南流注于渭，是多白金白玉。",
+     "beasts": [],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白金、白玉"
+     ]
+    },
+    {
+     "id": "gangshan",
+     "name": "刚山",
+     "step": "又西百二十里",
+     "text": "又西百二十里，曰刚山，多柒木，多㻬琈之玉。刚水出焉，北流注于渭。",
+     "beasts": [],
+     "minerals": [],
+     "note": "是多神𩳚，人面兽身一足一手",
+     "plants": [],
+     "raw": [
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "gangshanwei",
+     "name": "刚山之尾",
+     "step": "又西二百里，至",
+     "text": "又西二百里，至刚山之尾。洛水出焉，而北流注于河。",
+     "beasts": [
+      "manman_beast"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yingdi",
+     "name": "英鞮之山",
+     "step": "又西三百五十里",
+     "text": "又西三百五十里，曰英鞮之山，上多漆木，下多金玉，鸟兽尽白。涴水出焉，而北流注于陵羊之泽。",
+     "beasts": [
+      "ranyi"
+     ],
+     "note": "鸟兽尽白",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zhongqu",
+     "name": "中曲之山",
+     "step": "又西三百里",
+     "text": "又西三百里，曰中曲之山，其阳多玉，其阴多雄黄、白玉及金。",
+     "beasts": [
+      "bo3"
+     ],
+     "plants": [
+      "huaimu"
+     ],
+     "minerals": [],
+     "raw": [
+      "青雄黄"
+     ]
+    },
+    {
+     "id": "guishan_b",
+     "name": "邽山",
+     "step": "又西二百六十里",
+     "text": "又西二百六十里，曰邽山。蒙水出焉，南流注于洋水，其中多黄贝。",
+     "beasts": [
+      "qiongqi",
+      "luoyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "niaoshutong",
+     "name": "鸟鼠同穴之山",
+     "step": "又西二百二十里",
+     "text": "又西二百二十里，曰鸟鼠同穴之山，其上多白虎、白玉。渭水出焉，而东流注于河。",
+     "beasts": [
+      "saoyu"
+     ],
+     "minerals": [],
+     "note": "其上多白虎",
+     "plants": [],
+     "raw": [
+      "白玉"
+     ]
+    },
+    {
+     "id": "yanzi",
+     "name": "崦嵫之山",
+     "step": "西南三百六十里",
+     "text": "西南三百六十里，曰崦嵫之山，其上多丹木，其阳多龟，其阴多玉。苕水出焉，而西流注于海，其中多砥砺。",
+     "beasts": [
+      "shuhu",
+      "renmianxiao"
+     ],
+     "plants": [
+      "danmu"
+     ],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "bs1",
+   "name": "北山经·首经（节选）",
+   "jing": "北山经",
+   "full": false,
+   "god": "其神皆人面蛇身",
+   "sum": "自单狐之山至于隄山，凡二十五山（本图节取有异兽之山）",
+   "mounts": [
+    {
+     "id": "qiuru",
+     "name": "求如之山",
+     "step": "又北二百五十里",
+     "text": "又北二百五十里，曰求如之山，其上多铜，其下多玉，无草木。滑水出焉，而西流注于诸毗之水。",
+     "beasts": [
+      "huayu",
+      "shuima"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "铜"
+     ]
+    },
+    {
+     "id": "daishan",
+     "name": "带山",
+     "step": "又北三百里",
+     "text": "又北三百里，曰带山，其上多玉，其下多青碧。彭水出焉，而西流注于芘湖之水。",
+     "beasts": [
+      "huanshu",
+      "qiyu_dai",
+      "tiaoyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qiaoming",
+     "name": "谯明之山",
+     "step": "又北四百里",
+     "text": "又北四百里，曰谯明之山。谯水出焉，西流注于河。是山也，无草木，多青雄黄。",
+     "beasts": [
+      "heluoyu",
+      "menghuai"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "青雄黄"
+     ]
+    },
+    {
+     "id": "zhuoguang",
+     "name": "涿光之山",
+     "step": "又北三百五十里",
+     "text": "又北三百五十里，曰涿光之山。嚣水出焉，而西流注于河。其上多松柏，其下多棕橿。",
+     "beasts": [
+      "xixixi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guoshan",
+     "name": "虢山",
+     "step": "又北三百八十里",
+     "text": "又北三百八十里，曰虢山，其上多漆，其下多桐椐。伊水出焉，西流注于河。其兽多橐驼。",
+     "beasts": [
+      "yu4"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "danxun",
+     "name": "丹熏之山",
+     "step": "又北二百里",
+     "text": "又北二百里，曰丹熏之山，其上多樗柏，其草多韭薤，多丹雘。",
+     "beasts": [
+      "ershu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "shizhe",
+     "name": "石者之山",
+     "step": "又北二百八十里",
+     "text": "又北二百八十里，曰石者之山，其上无草木，多瑶碧。泚水出焉，西流注于河。",
+     "beasts": [
+      "mengji"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "瑶碧"
+     ]
+    },
+    {
+     "id": "bianchun",
+     "name": "边春之山",
+     "step": "又北百一十里",
+     "text": "又北百一十里，曰边春之山，多葱、葵、韭、桃、李。杠水出焉，而西流注于泑泽。",
+     "beasts": [
+      "youyan"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "manlian",
+     "name": "蔓联之山",
+     "step": "又北二百里",
+     "text": "又北二百里，曰蔓联之山，其上无草木。",
+     "beasts": [
+      "zuzi",
+      "jiao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "danzhang",
+     "name": "单张之山",
+     "step": "又北百八十里",
+     "text": "又北百八十里，曰单张之山，其上无草木。栎水出焉，而南流注于杠水。",
+     "beasts": [
+      "zhujian",
+      "baiye"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guanti",
+     "name": "灌题之山",
+     "step": "又北三百二十里",
+     "text": "又北三百二十里，曰灌题之山，其上多樗柘，其下多流沙，多砥。匠韩之水出焉，而西流注于泑泽，其中多磁石。",
+     "beasts": [
+      "nafu",
+      "songsi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "daxian",
+     "name": "大咸之山",
+     "step": "北二百八十里",
+     "text": "北二百八十里，曰大咸之山，无草木，其下多玉。是山也，四方，不可以上。",
+     "beasts": [
+      "changshe"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "玉"
+     ]
+    },
+    {
+     "id": "shaoxian",
+     "name": "少咸之山",
+     "step": "又北二百里",
+     "text": "又北二百里，曰少咸之山，无草木，多青碧。敦水出焉，东流注于雁门之水。",
+     "beasts": [
+      "yayu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yufa",
+     "name": "狱法之山",
+     "step": "又北二百里",
+     "text": "又北二百里，曰狱法之山。瀤泽之水出焉，而东北流注于泰泽。",
+     "beasts": [
+      "shanhuan"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "beiyue",
+     "name": "北岳之山",
+     "step": "又北二里",
+     "text": "又北二里，曰北岳之山，多枳棘刚木。诸怀之水出焉，而西流注于嚣水。",
+     "beasts": [
+      "zhuhuai"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "hunxi",
+     "name": "浑夕之山",
+     "step": "又北百八十里",
+     "text": "又北百八十里，曰浑夕之山，无草木，多铜玉。嚣水出焉，而西北流注于海。",
+     "beasts": [
+      "feiyi_hunxi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dishan_bs",
+     "name": "隄山",
+     "step": "又北百七十里",
+     "text": "又北百七十里，曰隄山，多马。隄水出焉，而东流注于泰泽，其中多龙龟。",
+     "beasts": [
+      "za"
+     ],
+     "note": "泰泽之中多龙龟",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "bs2",
+   "name": "北次二经、北次三经（节选）",
+   "jing": "北山经",
+   "full": false,
+   "god": "北次二经神皆蛇身人面；北次三经神马身人面者廿神",
+   "sum": "自管涔之山至于敦题之山凡十七山；自太行之山至于毋逢之山凡四十六山（节取）",
+   "mounts": [
+    {
+     "id": "duntou",
+     "name": "敦头之山",
+     "step": "又北三百五十里",
+     "text": "又北三百五十里，曰敦头之山，其上多金玉，无草木。旄水出焉，而东流注于印泽。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "gouwu",
+     "name": "钩吾之山",
+     "step": "又北三百五十里",
+     "text": "又北三百五十里，曰钩吾之山，其上多玉，其下多铜。",
+     "beasts": [
+      "paoxiao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "beixiao",
+     "name": "北嚣之山",
+     "step": "又北三百里",
+     "text": "又北三百里，曰北嚣之山，无石，其阳多碧，其阴多玉。涔水出焉，而东流注于邛泽。",
+     "beasts": [],
+     "note": "有独𤞞、𪄀𪃑诸兽，僻字从略",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "liangqu_bs",
+     "name": "梁渠之山",
+     "step": "又北三百五十里",
+     "text": "又北三百五十里，曰梁渠之山，无草木，多金玉。修水出焉，而东流注于雁门。",
+     "beasts": [
+      "juzhi",
+      "xiao2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "huanshan_bs",
+     "name": "洹山",
+     "step": "又北水行五百里，流沙三百里，至于",
+     "text": "又北水行五百里，流沙三百里，至于洹山，其上多金玉。",
+     "beasts": [
+      "sangmu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guishan_bs",
+     "name": "归山",
+     "step": "北次三经之首，曰太行之山，其首曰",
+     "text": "北次三经之首，曰太行之山。其首曰归山，其上有金玉，其下有碧。",
+     "beasts": [
+      "ben2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "longhou",
+     "name": "龙侯之山",
+     "step": "又东北二百里",
+     "text": "又东北二百里，曰龙侯之山，无草木，多金玉。决决之水出焉，而东流注于河。",
+     "beasts": [
+      "renyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "macheng",
+     "name": "马成之山",
+     "step": "又东北二百里",
+     "text": "又东北二百里，曰马成之山，其上多文石，其阴多金玉。",
+     "beasts": [
+      "tianma",
+      "quju"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "tianchi",
+     "name": "天池之山",
+     "step": "又东北七十里",
+     "text": "又东北七十里，曰咸山…又东北二百里，曰天池之山，其上无草木，多文石。",
+     "beasts": [
+      "feishu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yangshan_bs",
+     "name": "阳山",
+     "step": "又东三百里",
+     "text": "又东三百里，曰阳山，其上多玉，其下多金铜。留水出焉，而南流注于河。",
+     "beasts": [
+      "xiangshe"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jingshan_bs",
+     "name": "景山（北次三经）",
+     "step": "又南三百里",
+     "text": "又南三百里，曰景山，南望盐贩之泽，北望少泽。其阴多赭，其阳多玉。",
+     "beasts": [
+      "suanyu"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "赭"
+     ]
+    },
+    {
+     "id": "xuanyuan_bs",
+     "name": "轩辕之山",
+     "step": "又东北二百里",
+     "text": "又东北二百里，曰轩辕之山，其上多铜，其下多竹。",
+     "beasts": [
+      "huangniao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fajiu",
+     "name": "发鸠之山",
+     "step": "又北二百里",
+     "text": "又北二百里，曰发鸠之山，其上多柘木。漳水出焉，东流注于河。",
+     "beasts": [
+      "jingwei"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "taixi",
+     "name": "泰戏之山",
+     "step": "又北三百里",
+     "text": "又北三百里，曰泰戏之山，无草木，多金玉。虖沱之水出焉，而东流注于溇水。",
+     "beasts": [
+      "didi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qianshan_bs",
+     "name": "乾山",
+     "step": "又北四百里",
+     "text": "又北四百里，曰乾山，无草木，其阳有金玉，其阴有铁而无水。",
+     "beasts": [
+      "yuan2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "ds1",
+   "name": "东山经·首经、东次二经（节选）",
+   "jing": "东山经",
+   "full": false,
+   "god": "首经神状皆人身龙首；东次二经神状皆兽身人面载觡",
+   "sum": "首经凡十二山；东次二经凡十七山（节取）",
+   "mounts": [
+    {
+     "id": "xunzhuang",
+     "name": "栒状之山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰栒状之山，其上多金玉，其下多青碧石。𣲵水出焉，而北流注于湖水。",
+     "beasts": [
+      "congcong",
+      "zishu",
+      "zhenyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dushan_ds",
+     "name": "独山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰独山，其上多金玉，其下多美石。末涂之水出焉，而东南流注于沔。",
+     "beasts": [
+      "zhizhi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "taishan_ds",
+     "name": "泰山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰泰山，其上多玉，其下多金。环水出焉，东流注于江，其中多水玉。",
+     "beasts": [
+      "tongtong"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "水玉"
+     ]
+    },
+    {
+     "id": "kongsang",
+     "name": "空桑之山（东次二经）",
+     "step": "东次二经之首",
+     "text": "东次二经之首，曰空桑之山，北临食水，东望沮吴，南望沙陵，西望湣泽。",
+     "beasts": [
+      "lingling"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "geshan",
+     "name": "葛山之首",
+     "step": "又南三百八十里",
+     "text": "又南三百八十里，曰葛山之首，无草木。澧水出焉，东流注于余泽。",
+     "beasts": [
+      "zhubieyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yue_shan",
+     "name": "余峨之山",
+     "step": "又南三百八十里",
+     "text": "又南三百八十里，曰余峨之山，其上多梓楠，其下多荆杞。杂余之水出焉，东流注于黄水。",
+     "beasts": [
+      "qiuyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "gengshan",
+     "name": "耿山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰耿山，无草木，多水碧，多大蛇。",
+     "beasts": [
+      "zhuru"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "水碧"
+     ]
+    },
+    {
+     "id": "luqi",
+     "name": "卢其之山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰卢其之山，无草木，多沙石。沙水出焉，南流注于涔水。",
+     "beasts": [
+      "lihu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "gufeng",
+     "name": "姑逢之山",
+     "step": "又南三百里",
+     "text": "又南三百里，曰姑逢之山，无草木，多金玉。",
+     "beasts": [
+      "bibi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fuli",
+     "name": "凫丽之山",
+     "step": "又南五百里",
+     "text": "又南五百里，曰凫丽之山，其上多金玉，其下多箴石。",
+     "beasts": [
+      "longzhi"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "箴石"
+     ]
+    },
+    {
+     "id": "yinshan_ds",
+     "name": "䃌山",
+     "step": "又南五百里",
+     "text": "又南五百里，曰䃌山，南临䃌水，东望湖泽。",
+     "beasts": [
+      "youyou",
+      "xiegou"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "ds2",
+   "name": "东次三经、东次四经（节选）",
+   "jing": "东山经",
+   "full": false,
+   "god": "东次三经神状皆人身而羊角",
+   "sum": "东次三经凡九山；东次四经凡八山（节取）",
+   "mounts": [
+    {
+     "id": "shihu",
+     "name": "尸胡之山",
+     "step": "东次三经之首",
+     "text": "东次三经之首，曰尸胡之山，北望详山，其上多金玉，其下多棘。",
+     "beasts": [
+      "wuhu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qizhong_ds",
+     "name": "跂踵之山",
+     "step": "又南水行五百里，流沙五百里，有山焉，曰",
+     "text": "有山焉，曰跂踵之山，广员二百里，无草木，有大蛇，其上多玉。有水焉，广员四十里皆涌，其名曰深泽，其中多蠵龟。",
+     "beasts": [
+      "gagayu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "mouyu",
+     "name": "踇隅之山",
+     "step": "又南水行九百里",
+     "text": "又南水行九百里，曰踇隅之山，其上多草木，多金玉，多赭。",
+     "beasts": [
+      "jingjing"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "beihao",
+     "name": "北号之山",
+     "step": "东次四经之首",
+     "text": "东次四经之首，曰北号之山，临于北海。食水出焉，而东北流注于海。",
+     "beasts": [
+      "heju",
+      "qique"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dongshi",
+     "name": "东始之山",
+     "step": "又南三百二十里",
+     "text": "又南三百二十里，曰东始之山，上多苍玉。泚水出焉，而东北流注于海，其中多美贝。",
+     "beasts": [
+      "qi3"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "nvzheng",
+     "name": "女烝之山",
+     "step": "又东南三百里",
+     "text": "又东南三百里，曰女烝之山，其上无草木。石膏水出焉，而西流注于鬲水。",
+     "beasts": [
+      "boyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qinshan_ds",
+     "name": "钦山",
+     "step": "又东南二百里",
+     "text": "又东南二百里，曰钦山，多金玉而无石。师水出焉，而北流注于皋泽。",
+     "beasts": [
+      "dangkang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "zitong",
+     "name": "子桐之山",
+     "step": "又东南二百里",
+     "text": "又东南二百里，曰子桐之山。子桐之水出焉，而西流注于余如之泽。",
+     "beasts": [
+      "huayu2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yanshan_ds",
+     "name": "剡山",
+     "step": "又东北二百里",
+     "text": "又东北二百里，曰剡山，多金玉。",
+     "beasts": [
+      "heyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "taishan_ds2",
+     "name": "太山（东次四经）",
+     "step": "又东二百里",
+     "text": "又东二百里，曰太山，上多金玉、桢木。钩水出焉，而北流注于劳水。",
+     "beasts": [
+      "fei2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "zs1",
+   "name": "中山经·薄山之首（节选）",
+   "jing": "中山经",
+   "full": false,
+   "god": "历儿冢也，祠礼太牢之具",
+   "sum": "薄山之首自甘枣之山至于鼓镫之山，凡十五山（节取）",
+   "mounts": [
+    {
+     "id": "quzhu",
+     "name": "渠猪之山",
+     "step": "又东十五里",
+     "text": "又东十五里，曰渠猪之山，其上多竹。渠猪之水出焉，而南流注于河。",
+     "beasts": [
+      "haoyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "niushou",
+     "name": "牛首之山",
+     "step": "又北三十里",
+     "text": "又北三十里，曰牛首之山。劳水出焉，而西流注于潏水，是多飞鱼，其状如鲋，食之已痔。",
+     "beasts": [
+      "guicao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "huoshan",
+     "name": "霍山",
+     "step": "又北四十里",
+     "text": "又北四十里，曰霍山，其木多榖。",
+     "beasts": [
+      "feifei"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yinshan_zs",
+     "name": "阴山（薄山之首）",
+     "step": "又北三十五里",
+     "text": "又北三十五里，曰阴山，多砺石、文石。少水出焉，其中多彫棠。",
+     "beasts": [
+      "diaotang"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "砺石、文石"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zs2",
+   "name": "中次二经、中次三经（节选）",
+   "jing": "中山经",
+   "full": false,
+   "god": "中次二经神皆人面而鸟身；中次三经祠泰逢、熏池、武罗",
+   "sum": "济山之首自辉诸之山至于蔓渠之山凡九山；萯山之首凡五山（节取）",
+   "mounts": [
+    {
+     "id": "xianshan",
+     "name": "鲜山",
+     "step": "又西三百里",
+     "text": "又西三百里，曰鲜山，多金玉，无草木。鲜水出焉，而北流注于伊水。",
+     "beasts": [
+      "mingshe"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yangshan_zs",
+     "name": "阳山（中次二经）",
+     "step": "又西三百里",
+     "text": "又西三百里，曰阳山，多石，无草木。阳水出焉，而北流注于伊水。",
+     "beasts": [
+      "huashe"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "kunwu",
+     "name": "昆吾之山",
+     "step": "又西二百里",
+     "text": "又西二百里，曰昆吾之山，其上多赤铜。",
+     "beasts": [
+      "longchi"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "赤铜"
+     ]
+    },
+    {
+     "id": "manqu",
+     "name": "蔓渠之山",
+     "step": "又西一百五十里",
+     "text": "又西一百五十里，曰蔓渠之山，其上多金玉，其下多竹箭。伊水出焉，而东流注于洛。",
+     "beasts": [
+      "mafu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "aoan",
+     "name": "敖岸之山",
+     "step": "中次三经萯山之首",
+     "text": "中次三经萯山之首，曰敖岸之山，其阳多㻬琈之玉，其阴多赭、黄金。北望河林，其状如茜如举。",
+     "beasts": [
+      "xunchi",
+      "fuzhu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "qingyao",
+     "name": "青要之山",
+     "step": "又东十里",
+     "text": "又东十里，曰青要之山，实惟帝之密都。北望河曲，是多驾鸟。南望墠渚，禹父之所化。",
+     "beasts": [
+      "wuluo",
+      "yao3"
+     ],
+     "plants": [
+      "xuncao2"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guishan_zs",
+     "name": "騩山（中次三经）",
+     "step": "又东十里",
+     "text": "又东十里，曰騩山，其上有美枣，其阴有㻬琈之玉。正回之水出焉，而北流注于河。",
+     "beasts": [
+      "feiyu3"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "heshan",
+     "name": "和山",
+     "step": "又东二十里",
+     "text": "又东二十里，曰和山，其上无草木而多瑶碧，实惟河之九都。是山也五曲，九水出焉，合而北流注于河。",
+     "beasts": [
+      "taifeng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "zs3",
+   "name": "中次四经、中次五经（节选）",
+   "jing": "中山经",
+   "full": false,
+   "god": "其神状皆人面兽身",
+   "sum": "釐山之首凡九山；薄山之首凡十六山（节取）",
+   "mounts": [
+    {
+     "id": "lishan_zs",
+     "name": "厘山",
+     "step": "又西一百二十里",
+     "text": "又西一百二十里，曰厘山，其阳多玉，其阴多蒐。滽滽之水出焉，而南流注于伊水。",
+     "beasts": [
+      "xiqu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xiuyu",
+     "name": "休与之山",
+     "step": "中次七经苦山之首",
+     "text": "中次七经苦山之首，曰休与之山。",
+     "beasts": [
+      "ditai"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guyao",
+     "name": "姑媱之山",
+     "step": "东三百里，曰鼓钟之山…又东二百里，曰",
+     "text": "鼓钟之山，帝台之所以觞百神也。又东二百里，曰姑媱之山。",
+     "beasts": [
+      "feicao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "kushan",
+     "name": "苦山",
+     "step": "又东二十里",
+     "text": "又东二十里，曰苦山。",
+     "beasts": [
+      "shangao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dushan_zs",
+     "name": "堵山",
+     "step": "又东二十七里",
+     "text": "又东二十七里，曰堵山，是多怪风雨。",
+     "beasts": [
+      "tianyu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fanggao",
+     "name": "放皋之山",
+     "step": "又东五十二里",
+     "text": "又东五十二里，曰放皋之山。明水出焉，南流注于伊水，其中多苍玉。",
+     "beasts": [
+      "wenwen"
+     ],
+     "plants": [
+      "mengmu"
+     ],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dabei",
+     "name": "大𩇵之山",
+     "step": "又东五十七里",
+     "text": "又东五十七里，曰大𩇵之山，多㻬琈之玉，多麋玉。其阳狂水出焉，西南流注于伊水。",
+     "beasts": [
+      "sanzugui",
+      "niushang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "banshi",
+     "name": "半石之山",
+     "step": "又东七十里",
+     "text": "又东七十里，曰半石之山。来需之水出于其阳，西流注于伊水。",
+     "beasts": [
+      "jiarong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "shaoshi",
+     "name": "少室之山",
+     "step": "又东五十里",
+     "text": "又东五十里，曰少室之山，百草木成囷。休水出焉，而北流注于洛。",
+     "beasts": [
+      "dixiu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jiangshan",
+     "name": "讲山",
+     "step": "又北三十里",
+     "text": "又北三十里，曰讲山，其上多玉，多柘、多柏。",
+     "beasts": [
+      "diwu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "zs4",
+   "name": "中次六经至十二经（节选）",
+   "jing": "中山经",
+   "full": false,
+   "god": "中次六经神状人面三首；中次十一经神皆彘身人首",
+   "sum": "缟羝山之首凡十四山；荆山之首凡四十八山；洞庭山之首凡十五山（节取）",
+   "mounts": [
+    {
+     "id": "pingfeng",
+     "name": "平逢之山",
+     "step": "中次六经缟羝山之首",
+     "text": "中次六经缟羝山之首，曰平逢之山，南望伊洛，东望谷城之山，无草木，无水，多沙石。",
+     "beasts": [
+      "jiaochong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "kuishan",
+     "name": "廆山",
+     "step": "西十里",
+     "text": "西十里，曰廆山，多㻬琈之玉。其阴有谷焉，名曰雚谷，其木多柳楮。",
+     "beasts": [
+      "lingyao"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "㻬琈之玉"
+     ]
+    },
+    {
+     "id": "kuafushan",
+     "name": "夸父之山",
+     "step": "又西九十里",
+     "text": "又西九十里，曰夸父之山，其阳多玉，其阴多铁。湖水出焉，而北流注于河，其中多珚玉。",
+     "beasts": [
+      "taolin"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "珚玉"
+     ]
+    },
+    {
+     "id": "nvji_zs",
+     "name": "女几之山（中次八经）",
+     "step": "中次八经荆山之首，曰景山…东北百二十里",
+     "text": "中次八经荆山之首，曰景山。又东北百二十里，曰女几之山，其上多玉，其下多黄金，其鸟多白鷮，多翟，多鸩。",
+     "beasts": [],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "guangshan",
+     "name": "光山",
+     "step": "又东百三十里",
+     "text": "又东百三十里，曰光山，其上多碧，其下多木。",
+     "beasts": [
+      "jimeng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jushan",
+     "name": "崌山",
+     "step": "中次九经岷山之首，曰女几之山…又东一百五十里",
+     "text": "中次九经岷山之首，曰女几之山。又东一百五十里，曰崌山。江水出焉，东流注于大江，其中多怪蛇。",
+     "beasts": [
+      "qiezhi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xiongshan",
+     "name": "熊山",
+     "step": "又东一百五十里",
+     "text": "又东一百五十里，曰熊山。有穴焉，熊之穴恒出神人。夏启而冬闭；是穴也，冬启乃必有兵。",
+     "beasts": [],
+     "note": "熊穴冬启必有兵",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fuzhou",
+     "name": "复州之山",
+     "step": "中次十经首阳之山…又西二十里",
+     "text": "中次十经之首，曰首阳之山。又西二十里，曰复州之山，其木多檀，其阳多黄金。",
+     "beasts": [
+      "qizhi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fengshan",
+     "name": "丰山",
+     "step": "又东南三百里",
+     "text": "又东南三百里，曰丰山。有九钟焉，是知霜鸣。",
+     "beasts": [
+      "yonghe",
+      "gengfu",
+      "jiuzhong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yaobi_shan",
+     "name": "瑶碧之山",
+     "step": "又东六十里",
+     "text": "又东六十里，曰瑶碧之山，其木多梓楠，其阴多青雘，其阳多白金。",
+     "beasts": [
+      "zhen4"
+     ],
+     "minerals": [],
+     "plants": [],
+     "raw": [
+      "白金"
+     ]
+    },
+    {
+     "id": "zhili",
+     "name": "支离之山",
+     "step": "又东四十里",
+     "text": "又东四十里，曰支离之山。济水出焉，南流注于汉。",
+     "beasts": [
+      "yingshao"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jinli",
+     "name": "堇理之山",
+     "step": "又西北一百里",
+     "text": "又西北一百里，曰堇理之山，其上多松柏，多美梓，其阴多丹雘，多金。",
+     "beasts": [
+      "qinggeng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yigu",
+     "name": "依轱之山",
+     "step": "又东南三十里",
+     "text": "又东南三十里，曰依轱之山，其上多杻橿，多苴。",
+     "beasts": [
+      "lin2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "gaoqian",
+     "name": "高前之山",
+     "step": "又东南五十里",
+     "text": "又东南五十里，曰高前之山。其上有水焉，甚寒而清，帝台之浆也，饮之者不心痛。",
+     "beasts": [],
+     "note": "帝台之浆，饮之不心痛",
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "congshan",
+     "name": "从山",
+     "step": "又东南三十五里",
+     "text": "又东南三十五里，曰从山，其上多松柏，其下多竹。",
+     "beasts": [
+      "sanzubie"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yidi",
+     "name": "倚帝之山",
+     "step": "又东三十里",
+     "text": "又东三十里，曰倚帝之山，其上多玉，其下多金。",
+     "beasts": [
+      "juru2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "xuanshan",
+     "name": "宣山",
+     "step": "又东五十五里",
+     "text": "又东五十五里，曰宣山。沦水出焉，东南流注于瀙水，其中多蛟。",
+     "beasts": [
+      "dinvsang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "lishi",
+     "name": "历石之山",
+     "step": "又东北七十里",
+     "text": "又东北七十里，曰历石之山，其木多荆芑，其阳多黄金。",
+     "beasts": [
+      "liangqu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "chouyang",
+     "name": "丑阳之山",
+     "step": "又东二百里",
+     "text": "又东二百里，曰丑阳之山，其上多椆椐。",
+     "beasts": [
+      "zhijiu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jishan_zs",
+     "name": "几山",
+     "step": "又东三百五十里",
+     "text": "又东三百五十里，曰几山，其木多楢檀杻，其草多香。",
+     "beasts": [
+      "wenlin"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "yunshan",
+     "name": "云山",
+     "step": "中次十二经洞庭山之首，曰篇遇之山…又东南五十里",
+     "text": "中次十二经洞庭山之首，曰篇遇之山。又东南五十里，曰云山，无草木。",
+     "beasts": [
+      "guizhu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "fufu",
+     "name": "夫夫之山",
+     "step": "又东一百五十里",
+     "text": "又东一百五十里，曰夫夫之山，其上多黄金，其下多青雄黄，其木多桑楮。",
+     "beasts": [
+      "yuer2"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "dongting",
+     "name": "洞庭之山",
+     "step": "又东南一百十里",
+     "text": "又东南一百十里，曰洞庭之山，其上多黄金，其下多银铁。帝之二女居之。",
+     "beasts": [
+      "dinver"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "jigong",
+     "name": "即公之山",
+     "step": "又东南二百里",
+     "text": "又东南二百里，曰即公之山，其上多黄金，其下多㻬琈之玉。",
+     "beasts": [
+      "gui3"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  },
+  {
+   "id": "sh",
+   "name": "四海异览",
+   "jing": "四海异览",
+   "full": true,
+   "god": "海外四方皆有方位之神",
+   "sum": "海经所见：钟山之神、大禹诛妖、夸父逐日、刑天争神诸大奇观",
+   "mounts": [
+    {
+     "id": "sh_zhongshan",
+     "name": "钟山",
+     "step": "海外北经",
+     "text": "钟山之神，名曰烛阴，视为昼，瞑为夜。身长千里。其为物，人面，蛇身，赤色，居钟山下。",
+     "beasts": [
+      "zhuyin"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_xiangliu",
+     "name": "昆仑之北",
+     "step": "海外北经",
+     "text": "共工之臣曰相柳氏，九首，以食于九山。禹杀相柳，三仞三沮，乃以为众帝之台。",
+     "beasts": [
+      "xiangliu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_bofu",
+     "name": "博父国",
+     "step": "海外北经",
+     "text": "夸父与日逐走，入日。未至，道渴而死。弃其杖，化为邓林。",
+     "beasts": [
+      "kuafu",
+      "denglin"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_changyang",
+     "name": "常羊之山",
+     "step": "海外西经",
+     "text": "形天与帝至此争神，帝断其首，葬之常羊之山。乃以乳为目，以脐为口，操干戚以舞。",
+     "beasts": [
+      "xingtian"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_baimin",
+     "name": "白民之国",
+     "step": "海外西经",
+     "text": "白民之国在龙鱼北，白身披发。有乘黄，其状如狐，其背上有角，乘之寿二千岁。",
+     "beasts": [
+      "chenghuang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_bingfeng",
+     "name": "巫咸国东",
+     "step": "海外西经",
+     "text": "并封在巫咸东，其状如彘，前后皆有首，黑。",
+     "beasts": [
+      "bingfeng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_chaoyang",
+     "name": "朝阳之谷",
+     "step": "海外东经",
+     "text": "朝阳之谷，神曰天吴，是为水伯。其为兽也，八首人面，八足八尾，皆青黄。",
+     "beasts": [
+      "tianwu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_tanggu",
+     "name": "汤谷",
+     "step": "海外东经",
+     "text": "下有汤谷。汤谷上有扶桑，十日所浴。九日居下枝，一日居上枝。",
+     "beasts": [
+      "fusang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_dongfang",
+     "name": "东方极地",
+     "step": "海外东经",
+     "text": "东方句芒，鸟身人面，乘两龙。",
+     "beasts": [
+      "goumang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_nanfang",
+     "name": "南方极地",
+     "step": "海外南经",
+     "text": "南方祝融，兽身人面，乘两龙。",
+     "beasts": [
+      "zhurong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_beifang",
+     "name": "北方极地",
+     "step": "海外北经",
+     "text": "北方禺强，人面鸟身，珥两青蛇，践两青蛇。",
+     "beasts": [
+      "yuqiang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_beijitian",
+     "name": "北极天柜",
+     "step": "大荒北经",
+     "text": "大荒之中，有山名曰北极天柜，海水北注焉。有神，九首人面鸟身，名曰九凤。",
+     "beasts": [
+      "jiufeng"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_xikun",
+     "name": "系昆之山",
+     "step": "大荒北经",
+     "text": "有共工之台，射者不敢北射。有人衣青衣，名曰黄帝女魃。",
+     "beasts": [
+      "nuba"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_xiongli",
+     "name": "凶犁土丘",
+     "step": "大荒东经",
+     "text": "应龙处南极，杀蚩尤与夸父，不得复上，故下数旱。旱而为应龙之状，乃得大雨。",
+     "beasts": [
+      "yinglong"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_liubo",
+     "name": "流波山",
+     "step": "大荒东经",
+     "text": "东海中有流波山，入海七千里。有兽焉，名曰夔。黄帝得之，以其皮为鼓，声闻五百里，以威天下。",
+     "beasts": [
+      "kui"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_linshi",
+     "name": "林氏国",
+     "step": "海内北经",
+     "text": "林氏国有珍兽，大若虎，五采毕具，尾长于身，名曰驺吾，乘之日行千里。",
+     "beasts": [
+      "zouwu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_quji",
+     "name": "从极之渊",
+     "step": "海内北经",
+     "text": "从极之渊深三百仞，维冰夷恒都焉，冰夷人面，乘两龙。",
+     "beasts": [
+      "bingyi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_kunlunxu",
+     "name": "昆仑虚",
+     "step": "海内西经",
+     "text": "海内昆仑之虚，在西北，帝之下都。面有九门，门有开明兽守之。",
+     "beasts": [
+      "kaiming"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_neinan",
+     "name": "弱水之畔",
+     "step": "海内南经",
+     "text": "窫窳龙首，居弱水中。有木，其名曰建木，在窫窳西弱水上。巴蛇食象，三岁而出其骨。",
+     "beasts": [
+      "jianmu",
+      "bashe"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_leize",
+     "name": "雷泽",
+     "step": "海内东经",
+     "text": "雷泽中有雷神，龙身而人头，鼓其腹。在吴西。",
+     "beasts": [
+      "leishen"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_hainei",
+     "name": "西南之野",
+     "step": "海内经",
+     "text": "有人首蛇身之神，名曰延维，人主得而飨食之，伯天下。",
+     "beasts": [
+      "yanwei"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_xiaoyang",
+     "name": "枭阳国",
+     "step": "海内南经",
+     "text": "枭阳国在北朐之西。其为人人面长唇，黑身有毛，反踵，见人笑亦笑。",
+     "beasts": [
+      "xiaoyang"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_dahuangxi",
+     "name": "大荒西极",
+     "step": "大荒西经",
+     "text": "有鱼偏枯，名曰鱼妇。颛顼死即复苏。帝俊妻常羲，生月十有二，此始浴之。",
+     "beasts": [
+      "yufu",
+      "changxi"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_xihe",
+     "name": "甘渊",
+     "step": "大荒南经",
+     "text": "有女子名曰羲和，方日浴于甘渊。羲和者，帝俊之妻，生十日。",
+     "beasts": [
+      "xihe"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_ruomu",
+     "name": "洞野之山",
+     "step": "大荒北经",
+     "text": "大荒之中，有衡石山、九阴山、洞野之山，上有赤树，青叶赤华，名曰若木。",
+     "beasts": [
+      "ruomu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    },
+    {
+     "id": "sh_songshan",
+     "name": "宋山",
+     "step": "大荒南经",
+     "text": "有木生山上，名曰枫木。枫木，蚩尤所弃其桎梏，是为枫木。",
+     "beasts": [
+      "fengmu"
+     ],
+     "plants": [],
+     "minerals": [],
+     "raw": []
+    }
+   ]
+  }
+ ]
+}
